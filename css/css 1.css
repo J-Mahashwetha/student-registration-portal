@@ -1,0 +1,195 @@
+/* p{
+    font-size:50px;
+    color: rgb(43, 226, 70);
+}
+#p1{
+    color:blueviolet;
+    text-align: center;
+    background-color: aqua;
+}
+
+#p2{
+    color:brown;
+} */
+
+/* class selector */
+/* .abc{
+    text-align: center;
+    background-color:rgb(136, 45, 221);
+}
+
+h1.abc{
+    text-align: center;
+    background-color:rgb(63, 203, 117);
+
+} */
+
+/* grouping selector */
+
+/* h1,p,h2{
+    text-align: center;
+    background-color: red;
+} */
+
+/* universal selector */
+
+/* *{
+    font-size:50px;
+    font-family:monospace;
+    background-color:blue;
+} */
+ /* padding and margin and border */
+
+/* * p{
+    background-color:blue;
+    padding-top: 40px;
+    padding-left:40px;
+    padding-right:40px;
+    padding-bottom:40px;
+
+} */
+ /* short hand property */
+
+/* p{ */
+    /* background-color: brown;
+    padding:40px,40px,40x,40px;
+    padding:40px,40px,80px;
+    padding:40px,80px; */ 
+    /* padding:40px ;
+ } */
+  /* border */
+/* p{
+  background-color:rgb(202, 195, 195);
+  border-width:10px;
+  border-style:solid;
+  border-color:blue;
+} */
+
+/* p{
+    background-color:aqua; */
+    /* border:5px red solid; 
+    border:5px red dotted;
+    border:5px red dashed;
+    border:5px red double;
+    border:5px yellow groove;
+    border:5px yellow ridge;
+     border:5px yellow inset; 
+    border:5px yellow outset;
+    border:thin rgb(8, 70, 158) solid; */
+     /* border:thick rgb(177, 20, 20) solid;
+}  */
+  /* margin */
+  /* p{ */
+    /* background-color:rgb(174, 45, 45); */
+    /* margin-top: 40px; */
+    /* margin-bottom:40px; */
+    /* margin-left:40px; */
+      /* margin-right:40px;
+  } */
+
+  /* p{
+    background-color:rgb(229, 65, 139);
+    /* margin:20px 30x 40px 50px; */
+      /* margin:30x 60px 100px;
+     margin:20px 20x 80px;  */
+      /* margin:80px; */
+      /* text-shadow:2px 2px 2px;
+  } */ 
+
+  /* descent selector */
+  /* div p{
+    background-color:brown;
+  } */
+
+  /* child selector */
+  /* div>p{
+    background-color:blueviolet;
+  } */
+
+  /* adjacent selector */
+  /* div+p{
+    background-color:aqua;
+  } */
+
+  /* general sibling */
+/* div~p{
+    background-color: blue;
+} */
+ /* pseudo elements */
+ /* p::first-letter {
+    color:red;
+ } */
+
+ /* p::first-line {
+    color:blue;
+ } */
+
+ /* p::before { */
+    /* content:"hello"; */
+    /* content:url("scenary.jpg");
+ } */
+ /* p::after{ */
+  /* content:"hai"; */
+  /* content:url("scenary.jpg") */
+ /* } */
+
+ /* pseudoclasses */
+
+ /* unvisited link */
+ /* a:link{color:(rgb(150, 5, 5)} */
+
+ /* visited link */
+ /* a:visited{color:brown} */
+
+ /* mouse over link */
+ /* a:hover {color:aqua} */
+
+ /* selected link */
+ /* a:active {color: rgb(118, 216, 19)} */
+
+ /* body{ */
+  /* background-color: aqua; */
+  /* background-image: url("scenary.jpg"); */
+  /* background-repeat:no-repeat; */
+  /* background-repeat: repeat-x; */
+  /* background-repeat:repeat-y; */
+  /* background-position: center center; */
+  /* background-position:center top; */
+  /* background-position: center bottom; */
+   /* background-position: right top; */
+    /* background-position: right bottom; */
+     /* background-position: right center; */
+      /* background-position: left bottom;
+       background-position: left center;
+        background-position: left top; */
+
+/* } */
+/* p{
+  text-transform: uppercase;
+  text-transform: lowercase;
+  text-transform: capitalize;
+} */
+
+/* p{
+text-align: center; */
+/* text-align: right;
+text-align: left;
+text-align: justify;
+text-shadow: 2px 2px red;
+text-shadow: 50px 50px 5px red;
+ */
+/* } */
+ 
+/* a{text-decoration:none;}
+ul{list-style:none;}
+/* li{display: inline;} */ 
+
+/* ul{ */
+  /* list-style:none;
+  background-color:blue;
+  text-align:center;
+}
+li{
+ dislay:inline;
+  padding:20px;
+} */
